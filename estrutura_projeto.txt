@@ -1,0 +1,30 @@
+.
+├── App.js
+├── DESENVOLVIMENTO.md
+├── INICIO_RAPIDO.md
+├── README.md
+├── app.json
+├── assets
+│   ├── adaptive-icon.png
+│   ├── favicon.png
+│   ├── icon.png
+│   └── splash-icon.png
+├── estrutura_projeto.txt
+├── index.js
+├── package-lock.json
+├── package.json
+└── src
+    ├── components
+    │   └── AccessibleButton.js
+    ├── data
+    │   └── busData.js
+    ├── navigation
+    │   └── AppNavigator.js
+    ├── screens
+    │   ├── BusSearchScreen.js
+    │   ├── BusTimerScreen.js
+    │   └── HomeScreen.js
+    └── utils
+        └── accessibility.js
+
+7 directories, 20 files
